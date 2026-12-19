@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "revision": "PG-C05",
+  "rows": [
+    [
+      "q10",
+      100,
+      [
+        "north",
+        "catalog",
+        "offer-a",
+        "p1",
+        "policy-3",
+        "swift"
+      ],
+      0.96,
+      "20% through noon"
+    ],
+    [
+      "q11",
+      200,
+      [
+        "north",
+        "catalog",
+        "offer-a",
+        "p1",
+        "policy-3",
+        "swift"
+      ],
+      0.89,
+      "One unit per order"
+    ],
+    [
+      "q12",
+      1000,
+      [
+        "north",
+        "catalog",
+        "offer-a",
+        "p1",
+        "policy-3",
+        "swift"
+      ],
+      0.97,
+      "20% through noon"
+    ],
+    [
+      "q13",
+      1100,
+      [
+        "north",
+        "catalog",
+        "offer-b",
+        "p1",
+        "policy-3",
+        "swift"
+      ],
+      0.99,
+      "10% through noon"
+    ],
+    [
+      "q14",
+      1200,
+      [
+        "north",
+        "catalog",
+        "offer-a",
+        "p2",
+        "policy-3",
+        "swift"
+      ],
+      0.97,
+      "20% through noon"
+    ]
+  ],
+  "entry": {
+    "id": "entry-1",
+    "scope": [
+      "north",
+      "catalog",
+      "offer-a",
+      "p1",
+      "policy-3",
+      "swift"
+    ],
+    "expires": 1000,
+    "answer": "20% through noon"
+  },
+  "prefix": {
+    "p1": "Answer from the supplied catalog.",
+    "p2": "Answer briefly from the supplied catalog."
+  },
+  "threshold": 0.92,
+  "min_prefix": 3
+}

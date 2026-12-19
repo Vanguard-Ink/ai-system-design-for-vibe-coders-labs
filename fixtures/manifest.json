@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "fixtures": {
+    "model_cases.json": {
+      "revision": "models-1",
+      "row_count": 60,
+      "sha256": "30fe7ebd369650a4fb6a4bc84a79e746cfcc69479de5018f12645036785532ab"
+    },
+    "option_profiles.json": {
+      "revision": "options-1",
+      "row_count": 3,
+      "sha256": "d246290e7102d101657b5c42411812e0dfd2db4e23d0cadb12a4357198894aa4"
+    },
+    "paper_cases/ch01.json": {
+      "revision": "PG-B01",
+      "row_count": 3,
+      "sha256": "04c2cede1e2ea3fdfb55b93ddea62628d16fd7606c93a4e370b9ff8507b5631d"
+    },
+    "paper_cases/ch02.json": {
+      "revision": "PG-S02",
+      "row_count": 2,
+      "sha256": "c739bc6c3503273b46a522f6fd36b29272c515ee340c9d54289888a74f158879"
+    },
+    "paper_cases/ch03.json": {
+      "revision": "PG-R03",
+      "row_count": 9,
+      "sha256": "a4b016018927a5f19d73229077111ec9345a5772fe7c1e80adfdb6ea2af60ebc"
+    },
+    "paper_cases/ch04.json": {
+      "revision": "PG-A04",
+      "row_count": 3,
+      "sha256": "729129edfcd31df3ce0addd4e05181e0af52d8b8707c124d47de201b21e6d2eb"
+    },
+    "paper_cases/ch05.json": {
+      "revision": "PG-C05",
+      "row_count": 5,
+      "sha256": "0510958236c5559c08720a616a18809c64a3d6c83090a875e4b3179bb27e8d67"
+    },
+    "paper_cases/ch06.json": {
+      "revision": "PG-Q06",
+      "row_count": 9,
+      "sha256": "106941586849d91278843b63566c3319139e72c531bfa691d0ef5a30b522a796"
+    },
+    "paper_cases/ch07.json": {
+      "revision": "PG-G07",
+      "row_count": 8,
+      "sha256": "1a316578b40822b24c6896092afd00728e3b7eee5a3fade1983d3e564f13b29e"
+    },
+    "paper_cases/ch08.json": {
+      "revision": "PG-T08",
+      "row_count": 12,
+      "sha256": "f3bba28576c3ee83a6f8333128c08f7b28ce6467db8775157acc50de355b7232"
+    },
+    "paper_cases/ch09.json": {
+      "revision": "PG-P09",
+      "row_count": 18,
+      "sha256": "92d40a4608a8f44c59b585f8a75b02ba554d87020f976ae62d9d9d1dbe7ff8cb"
+    },
+    "paper_cases/ch10.json": {
+      "revision": "PG-T10",
+      "row_count": 8,
+      "sha256": "06c4d531d8c65a8941568fd591dbddc1a5106b43fdf83d019717b245f8ed1d41"
+    },
+    "paper_cases/ch11.json": {
+      "revision": "PG-O11",
+      "row_count": 50,
+      "sha256": "02a2f1af43bb3359bd2e5e55a9204fb634cca8e846512c5d9f1e107d2aaa262b"
+    },
+    "rate_card.json": {
+      "revision": "rc1",
+      "row_count": 2,
+      "sha256": "479ddbc34018a5689a474ea2bc0845d47211ca4fe00bec28e372b71f5b817279"
+    },
+    "workload.json": {
+      "revision": "sale-1",
+      "row_count": 50,
+      "sha256": "3489918a7bfd66978491540b7209944b25d83fb611e73342b1a1b9aaed5a53ba",
+      "expanded_count": 50000
+    }
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "revision": "sale-1",
+  "rows": [
+    {
+      "pos": 0,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 1,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 2,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 3,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": true,
+      "cache_miss": true
+    },
+    {
+      "pos": 4,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 5,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 6,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 7,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 8,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 9,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 10,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 11,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 12,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 13,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 14,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 15,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 16,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 17,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 18,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 19,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 20,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 21,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 22,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 23,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 24,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 25,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 26,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 27,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 28,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 29,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 30,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 31,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 32,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 33,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 34,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 35,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 36,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 37,
+      "tenant": "north",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 38,
+      "tenant": "north",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 39,
+      "tenant": "north",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 40,
+      "tenant": "south",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 41,
+      "tenant": "south",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": true
+    },
+    {
+      "pos": 42,
+      "tenant": "south",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 43,
+      "tenant": "south",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 44,
+      "tenant": "south",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 45,
+      "tenant": "south",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 46,
+      "tenant": "south",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 47,
+      "tenant": "south",
+      "kind": "catalog",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 48,
+      "tenant": "south",
+      "kind": "carrier",
+      "critical": false,
+      "cache_miss": false
+    },
+    {
+      "pos": 49,
+      "tenant": "south",
+      "kind": "job",
+      "critical": false,
+      "cache_miss": false
+    }
+  ],
+  "waves": 1000,
+  "first_id": 62,
+  "wave_interval_ms": 40000,
+  "dispatch_tick_ms": 1000,
+  "retry_hint_ms": 400,
+  "upstream_429_ms": 100,
+  "cap_ud": 750000000,
+  "slots": 20,
+  "queue_caps": {
+    "north": 40,
+    "south": 10
+  },
+  "batch_size": 3,
+  "batch_start_ms": 2000,
+  "limits": {
+    "sale": [
+      10,
+      25
+    ],
+    "north": [
+      8,
+      20
+    ],
+    "south": [
+      2,
+      5
+    ]
+  },
+  "routes": {
+    "swift": [
+      2,
+      8000,
+      2750,
+      700
+    ],
+    "relay": [
+      3,
+      15000,
+      10000,
+      1450
+    ],
+    "frontier": [
+      5,
+      22000,
+      18000,
+      1750
+    ]
+  },
+  "fallback_duration_ms": 1300,
+  "baseline_spacing_ms": 1500,
+  "baseline_group_size": 6,
+  "retry_earliest_offset_ms": 500,
+  "policy_provider_limits": {
+    "swift": 900,
+    "relay": 1400,
+    "frontier": 1100,
+    "batch": 500
+  },
+  "billable_units": {
+    "swift": 5,
+    "relay": 10,
+    "frontier": 18
+  }
+}

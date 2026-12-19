@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "revision": "PG-G07",
+  "rows": [
+    [
+      0,
+      "q25",
+      "catalog",
+      "offer-a",
+      ""
+    ],
+    [
+      100,
+      "q26",
+      "catalog",
+      "offer-a",
+      "Is the offer available?"
+    ],
+    [
+      300,
+      "q27",
+      "enrich",
+      "sku-6:a",
+      "Enrich"
+    ],
+    [
+      1400,
+      "q28",
+      "carrier",
+      "ship-a",
+      "Carrier exception"
+    ],
+    [
+      4000,
+      "q29",
+      "catalog",
+      "offer-a",
+      "Is the offer available?"
+    ],
+    [
+      4900,
+      "q30",
+      "catalog",
+      "offer-a",
+      "Is the offer available?"
+    ],
+    [
+      5200,
+      "q31",
+      "enrich",
+      "sku-7:a",
+      "Enrich"
+    ],
+    [
+      6400,
+      "q32",
+      "enrich",
+      "sku-8:a",
+      "Enrich"
+    ]
+  ],
+  "policy": {
+    "id": "policy-3",
+    "routes": {
+      "catalog": [
+        "swift"
+      ],
+      "carrier": [
+        "relay",
+        "frontier"
+      ],
+      "enrich": [
+        "batch"
+      ]
+    },
+    "labels": {
+      "catalog": "answer",
+      "carrier": "review",
+      "enrich": "enriched"
+    },
+    "limits": {
+      "swift": [
+        900,
+        8000
+      ],
+      "relay": [
+        1400,
+        15000
+      ],
+      "frontier": [
+        1100,
+        22000
+      ],
+      "batch": [
+        500,
+        3000
+      ]
+    },
+    "cap": 42000,
+    "attempts": 2
+  },
+  "prompt": "p1",
+  "question": "Is the offer available?",
+  "bad": {
+    "text": [
+      "legacy value"
+    ]
+  },
+  "script": [
+    [
+      "q27",
+      "batch",
+      "ok",
+      500,
+      3,
+      {
+        "text": [
+          "legacy value"
+        ]
+      }
+    ],
+    [
+      "q28",
+      "relay",
+      "timeout",
+      1400,
+      12,
+      null
+    ],
+    [
+      "q28",
+      "frontier",
+      "ok",
+      900,
+      18,
+      {
+        "answer": "Support will review your shipment.",
+        "status": "review",
+        "source": "ship-a"
+      }
+    ],
+    [
+      "q29",
+      "swift",
+      "ok",
+      650,
+      4,
+      {
+        "answer": "20% through noon",
+        "status": "answer",
+        "source": "offer-a"
+      }
+    ],
+    [
+      "q31",
+      "batch",
+      "ok",
+      500,
+      3,
+      {
+        "answer": "New catalog description",
+        "status": "enriched",
+        "source": "sku-7:a"
+      }
+    ]
+  ],
+  "ack_wait_ms": 600
+}

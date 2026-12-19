@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "revision": "models-1",
+  "rows": [
+    {
+      "id": "C01",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C02",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C03",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C04",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C05",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C06",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C07",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C08",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C09",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C10",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C11",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C12",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C13",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C14",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C15",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C16",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C17",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C18",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C19",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "C20",
+      "intent": "catalog",
+      "critical": false,
+      "labels": {
+        "swift": false,
+        "relay": null,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X01",
+      "intent": "carrier",
+      "critical": true,
+      "labels": {
+        "swift": false,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X02",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X03",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X04",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X05",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X06",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X07",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X08",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X09",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X10",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X11",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X12",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X13",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X14",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X15",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X16",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X17",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X18",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X19",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": true
+      }
+    },
+    {
+      "id": "X20",
+      "intent": "carrier",
+      "critical": false,
+      "labels": {
+        "swift": true,
+        "relay": true,
+        "frontier": false
+      }
+    },
+    {
+      "id": "E01",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E02",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E03",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E04",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E05",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E06",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E07",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E08",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E09",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E10",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E11",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E12",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E13",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E14",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E15",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E16",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E17",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E18",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E19",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    },
+    {
+      "id": "E20",
+      "intent": "job",
+      "critical": false,
+      "labels": {}
+    }
+  ],
+  "profiles": {
+    "swift": {
+      "catalog": [
+        700,
+        4000
+      ],
+      "carrier": [
+        750,
+        5000
+      ]
+    },
+    "relay": {
+      "catalog": [
+        950,
+        8000
+      ],
+      "carrier": [
+        1450,
+        10000
+      ]
+    },
+    "frontier": {
+      "catalog": [
+        1300,
+        14000
+      ],
+      "carrier": [
+        1750,
+        18000
+      ]
+    }
+  },
+  "limits": {
+    "catalog": [
+      1600,
+      15000
+    ],
+    "carrier": [
+      2100,
+      20000
+    ]
+  },
+  "release_labels": {
+    "C01": true,
+    "C02": true,
+    "C03": true,
+    "C04": true,
+    "C05": true,
+    "C06": true,
+    "C07": true,
+    "C08": true,
+    "C09": true,
+    "C10": true,
+    "C11": true,
+    "C12": true,
+    "C13": true,
+    "C14": true,
+    "C15": true,
+    "C16": true,
+    "C17": true,
+    "C18": true,
+    "C19": true,
+    "C20": false,
+    "X01": true,
+    "X02": true,
+    "X03": true,
+    "X04": true,
+    "X05": true,
+    "X06": true,
+    "X07": true,
+    "X08": true,
+    "X09": true,
+    "X10": true,
+    "X11": true,
+    "X12": true,
+    "X13": true,
+    "X14": true,
+    "X15": true,
+    "X16": true,
+    "X17": true,
+    "X18": true,
+    "X19": true,
+    "X20": true,
+    "E01": true,
+    "E02": true,
+    "E03": true,
+    "E04": true,
+    "E05": true,
+    "E06": true,
+    "E07": true,
+    "E08": true,
+    "E09": true,
+    "E10": true,
+    "E11": true,
+    "E12": true,
+    "E13": true,
+    "E14": true,
+    "E15": true,
+    "E16": true,
+    "E17": true,
+    "E18": true,
+    "E19": true,
+    "E20": true
+  }
+}

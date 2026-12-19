@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "revision": "PG-Q06",
+  "rows": [
+    [
+      0,
+      "q16",
+      "j1",
+      "sku-1:a"
+    ],
+    [
+      100,
+      "q17",
+      "j2",
+      "sku-2:a"
+    ],
+    [
+      200,
+      "q18",
+      null,
+      null
+    ],
+    [
+      250,
+      "q19",
+      "j3",
+      "sku-3:a"
+    ],
+    [
+      300,
+      "q20",
+      "j4",
+      "sku-4:a"
+    ],
+    [
+      350,
+      "q21",
+      "j2",
+      "sku-2:a"
+    ],
+    [
+      900,
+      "q22",
+      null,
+      null
+    ],
+    [
+      1100,
+      "q23",
+      "j5",
+      "sku-5:a"
+    ],
+    [
+      1400,
+      "q24",
+      "j2",
+      "sku-2:a"
+    ]
+  ],
+  "item_results": {
+    "j1": "complete",
+    "j2": "failed:validation",
+    "j3": "complete",
+    "j4": "complete",
+    "j5": "complete"
+  },
+  "max_age": 600,
+  "cap_ud": 15000,
+  "max_queue": 3,
+  "batch_size": 3
+}

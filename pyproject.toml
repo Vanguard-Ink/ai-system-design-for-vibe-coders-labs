@@ -1,0 +1,9 @@
+[project]
+name = "ai-system-design-for-vibe-coders-labs"
+version = "1.0.0"
+description = "Offline PulseGrid companion labs for Book 05"
+requires-python = ">=3.11"
+dependencies = []
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Nathan Tran"}]

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "revision": "PG-T10",
+  "rows": [
+    [
+      "north",
+      "q52"
+    ],
+    [
+      "north",
+      "q53"
+    ],
+    [
+      "north",
+      "q54"
+    ],
+    [
+      "north",
+      "q55"
+    ],
+    [
+      "north",
+      "q56"
+    ],
+    [
+      "north",
+      "q57"
+    ],
+    [
+      "south",
+      "q58"
+    ],
+    [
+      "south",
+      "q59"
+    ]
+  ],
+  "duplicate": [
+    "south",
+    "q58"
+  ],
+  "workers": 2,
+  "provider_starts": 2,
+  "tenant_starts": 1,
+  "queue_limit": 2,
+  "cache_probes": [
+    [
+      "q60",
+      "north"
+    ],
+    [
+      "q61",
+      "south"
+    ]
+  ],
+  "provider_units": 4,
+  "attempt_units": 2,
+  "tenant_units": 2
+}

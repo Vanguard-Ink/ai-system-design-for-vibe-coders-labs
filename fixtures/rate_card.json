@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "revision": "rc1",
+  "currency": "USD",
+  "unit": "microdollar",
+  "rows": [
+    {
+      "id": "full",
+      "ud": 1000
+    },
+    {
+      "id": "prefix",
+      "ud": 250
+    }
+  ],
+  "attempt_maxima": {
+    "swift": 8000,
+    "relay": 15000,
+    "frontier": 22000,
+    "batch": 7000
+  },
+  "attempt_limit": 2,
+  "per_request_ud": 15000,
+  "delivery_ms": 200,
+  "live_deadline_ms": 3000,
+  "job_deadline_ms": 30000,
+  "p95_limit_ms": 2500,
+  "rolling_windows": {
+    "sale": [
+      1000,
+      4,
+      10
+    ],
+    "north": [
+      700,
+      3,
+      12
+    ]
+  },
+  "aligned_window_ms": 1000,
+  "aligned_allowances": {
+    "PG-T10": {
+      "sale": [
+        2,
+        4
+      ],
+      "north": [
+        1,
+        2
+      ],
+      "south": [
+        1,
+        2
+      ]
+    },
+    "sale-1": {
+      "sale": [
+        10,
+        25
+      ],
+      "north": [
+        8,
+        20
+      ],
+      "south": [
+        2,
+        5
+      ]
+    }
+  }
+}

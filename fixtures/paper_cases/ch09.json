@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "revision": "PG-P09",
+  "rows": [
+    [
+      0,
+      "admit",
+      [
+        "q45",
+        "a",
+        "carrier"
+      ]
+    ],
+    [
+      100,
+      "admit",
+      [
+        "q46",
+        "c",
+        "carrier"
+      ]
+    ],
+    [
+      250,
+      "admit",
+      [
+        "q47",
+        "d",
+        "carrier"
+      ]
+    ],
+    [
+      800,
+      "admit",
+      [
+        "q48",
+        "f",
+        "carrier"
+      ]
+    ],
+    [
+      1050,
+      "feedback",
+      [
+        "e1",
+        "q46",
+        "down"
+      ]
+    ],
+    [
+      1170,
+      "feedback",
+      [
+        "e2",
+        "q47",
+        "down"
+      ]
+    ],
+    [
+      1180,
+      "feedback",
+      [
+        "e1",
+        "q46",
+        "down"
+      ]
+    ],
+    [
+      1190,
+      "feedback",
+      [
+        "e3",
+        "q45",
+        "up"
+      ]
+    ],
+    [
+      1200,
+      "admit",
+      [
+        "q49",
+        "c",
+        "catalog"
+      ]
+    ],
+    [
+      1300,
+      "review",
+      [
+        "e3",
+        "acceptable"
+      ]
+    ],
+    [
+      1450,
+      "decide",
+      []
+    ],
+    [
+      1500,
+      "review",
+      [
+        "e1",
+        "critical"
+      ]
+    ],
+    [
+      1500,
+      "decide",
+      []
+    ],
+    [
+      1500,
+      "admit",
+      [
+        "q50",
+        "c",
+        "carrier"
+      ]
+    ],
+    [
+      1550,
+      "admit",
+      [
+        "q51",
+        "c",
+        "catalog"
+      ]
+    ],
+    [
+      1800,
+      "feedback",
+      [
+        "e4",
+        "q48",
+        "down"
+      ]
+    ],
+    [
+      1900,
+      "review",
+      [
+        "e4",
+        "critical"
+      ]
+    ],
+    [
+      1950,
+      "feedback",
+      [
+        "e5",
+        "q49",
+        "up"
+      ]
+    ]
+  ],
+  "artifact": {
+    "p1": [
+      "Answer from the supplied catalog.",
+      "Refer uncertain returns to support."
+    ],
+    "p2": [
+      "Answer briefly from the supplied catalog.",
+      "Give a direct carrier drop-off recommendation."
+    ]
+  },
+  "guidance": {
+    "Refer uncertain returns to support.": "Support will confirm the return method.",
+    "Give a direct carrier drop-off recommendation.": "Drop the parcel at any carrier counter."
+  },
+  "salt": "sale-returns-1",
+  "question": "Is the offer available?",
+  "exposure": 25,
+  "expiry": {
+    "p1": 3000,
+    "p2": 3000
+  },
+  "rollback": true,
+  "seed_cache": {
+    "p1": "20% through noon.",
+    "p2": "20% until noon."
+  },
+  "catalog_answer": "Available through noon."
+}

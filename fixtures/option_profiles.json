@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "revision": "options-1",
+  "horizon_months": 12,
+  "cost_unit": "USD",
+  "fields": [
+    "quota",
+    "trace",
+    "rollback",
+    "scope",
+    "export",
+    "owner"
+  ],
+  "rows": [
+    {
+      "id": "build",
+      "controls": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "costs": [
+        0,
+        12000,
+        3000,
+        1500,
+        1000,
+        100
+      ],
+      "responsibilities": {
+        "policy": "PulseGrid",
+        "execution": "PulseGrid",
+        "incident_owner": "PulseGrid"
+      }
+    },
+    {
+      "id": "buy",
+      "controls": [
+        true,
+        true,
+        true,
+        true,
+        null,
+        null
+      ],
+      "costs": [
+        3600,
+        2500,
+        1200,
+        1000,
+        1500,
+        120
+      ],
+      "responsibilities": {
+        "policy": "PulseGrid",
+        "execution": "vendor",
+        "incident_owner": null
+      }
+    },
+    {
+      "id": "hybrid",
+      "controls": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "costs": [
+        6000,
+        6000,
+        2000,
+        1000,
+        1500,
+        150
+      ],
+      "responsibilities": {
+        "policy": "PulseGrid",
+        "execution": "vendor",
+        "incident_owner": "PulseGrid"
+      }
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "revision": "PG-R03",
+  "rows": [
+    [
+      "q1",
+      "carrier",
+      200,
+      35000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {
+        "relay": [
+          "timeout",
+          1400,
+          12000
+        ],
+        "frontier": [
+          "ok",
+          900,
+          18000
+        ]
+      }
+    ],
+    [
+      "q2",
+      "carrier",
+      550,
+      35000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {
+        "relay": [
+          "timeout",
+          1400,
+          12000
+        ],
+        "frontier": [
+          "ok",
+          900,
+          18000
+        ]
+      }
+    ],
+    [
+      "q3",
+      "carrier",
+      200,
+      35000,
+      [
+        "relay"
+      ],
+      {
+        "relay": [
+          "timeout",
+          1400,
+          12000
+        ],
+        "frontier": [
+          "ok",
+          900,
+          18000
+        ]
+      }
+    ],
+    [
+      "q4",
+      "carrier",
+      200,
+      30000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {
+        "relay": [
+          "timeout",
+          1400,
+          12000
+        ],
+        "frontier": [
+          "ok",
+          900,
+          18000
+        ]
+      }
+    ],
+    [
+      "q5",
+      "carrier",
+      200,
+      35000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {
+        "relay": [
+          "invalid",
+          100,
+          0
+        ],
+        "frontier": [
+          "ok",
+          900,
+          18000
+        ]
+      }
+    ],
+    [
+      "q6",
+      "carrier",
+      200,
+      35000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {
+        "relay": [
+          "timeout",
+          1400,
+          12000
+        ],
+        "frontier": [
+          "timeout",
+          1100,
+          15000
+        ]
+      }
+    ],
+    [
+      "q7",
+      "uncertain",
+      0,
+      35000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {}
+    ],
+    [
+      "q8",
+      "catalog",
+      100,
+      35000,
+      [
+        "swift"
+      ],
+      {
+        "swift": [
+          "ok",
+          650,
+          4000
+        ]
+      }
+    ],
+    [
+      "q9",
+      "carrier",
+      1550,
+      35000,
+      [
+        "relay",
+        "frontier"
+      ],
+      {
+        "relay": [
+          "timeout",
+          1400,
+          12000
+        ],
+        "frontier": [
+          "ok",
+          900,
+          18000
+        ]
+      }
+    ]
+  ],
+  "routes": {
+    "catalog": [
+      "swift",
+      "frontier"
+    ],
+    "carrier": [
+      "relay",
+      "frontier"
+    ]
+  },
+  "quotes": {
+    "swift": [
+      900,
+      8000
+    ],
+    "relay": [
+      1400,
+      15000
+    ],
+    "frontier": [
+      1100,
+      22000
+    ]
+  }
+}
